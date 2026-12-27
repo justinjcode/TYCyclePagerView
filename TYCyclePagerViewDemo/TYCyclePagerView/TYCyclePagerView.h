@@ -14,6 +14,8 @@
 #endif
 #if __has_include(<TYCyclePagerView/TYPageControl.h>)
 #import <TYCyclePagerView/TYPageControl.h>
+#else
+#import "TYPageControl.h"
 #endif
 
 NS_ASSUME_NONNULL_BEGIN
